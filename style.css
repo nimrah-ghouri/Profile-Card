@@ -1,0 +1,85 @@
+* {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      section {
+        background-color: #e0dfe0;
+        border: 10px solid #2c2c2c;
+        height: 100vh;
+        border-radius: 8px;
+      }
+
+      .container{
+        display: flex;
+      }
+
+
+      .img img{
+        height: 200px;
+        width: 200px;
+        border: 6px solid #2c2c2c;
+        border-radius: 8px;
+             /* top right bottom left */
+        margin: 50px 50px 20px 100px; 
+      }
+
+      .name {
+             /* top right bottom left */
+        margin: 120px 50px 10px 100px;
+      }
+
+      .name h1{
+        font-size: 65px;
+        font-family: "Original Surfer";
+        color: #2c2c2c;
+        letter-spacing: 2px;
+      }
+
+      .name p{
+        font-size: 40px;
+        text-align: end;
+        font-family: "Almendra";
+        color: #2c2c2c;
+        letter-spacing: 2px;
+      }
+      
+      /* about */
+
+      .about{
+             /* top right bottom left */
+        margin: 20px 80px 20px 80px;
+       }
+
+      .about p{
+        font-size: 20px;
+        text-align: justify;
+        line-height: 30px;
+        letter-spacing: 2px;
+        word-spacing: 5px;
+      }
+      .about span{
+        border: 1px solid #896C6C;
+        border-radius: 8px;
+        padding: 4px 6px 4px 6px;
+      }
+
+      .points{
+            /* top right bottom left */
+        margin: 10px 80px 50px 110px;
+        font-size: 20px;
+        line-height: 45px;
+        letter-spacing: 2px;
+        word-spacing: 5px;
+      }
+      
+      .points span{
+        background-color: #896C6C;
+        color: white;
+        border-radius: 8px;
+        padding: 4px;
+        font-weight: bold;
+            /* top right bottom left */
+        margin: 15px 0px 15px 0px;
+      }    
